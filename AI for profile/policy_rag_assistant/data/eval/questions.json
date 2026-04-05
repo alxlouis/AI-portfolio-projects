@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What attendance percentage triggers an academic review, and how quickly does the recovery plan need signatures?",
+    "gold_phrases": ["70 percent attendance", "five business days"],
+    "gold_documents": ["Attendance Policy"],
+    "top_k": 4
+  },
+  {
+    "question": "Can students use AI tools on take-home assignments, and what must they disclose?",
+    "gold_phrases": ["take-home assignments", "disclose the tool used", "workflow step"],
+    "gold_documents": ["Ai Usage Policy"],
+    "top_k": 4
+  },
+  {
+    "question": "How many hours are required for internship credit, and what extra evaluation is needed?",
+    "gold_phrases": ["120 supervised hours", "final supervisor evaluation"],
+    "gold_documents": ["Internship Policy"],
+    "top_k": 4
+  },
+  {
+    "question": "What happens if a capstone team misses two advisor check-ins in a row?",
+    "gold_phrases": ["flagged for program intervention", "revised delivery plan"],
+    "gold_documents": ["Capstone Policy"],
+    "top_k": 4
+  },
+  {
+    "question": "When do excused absences count, and when does remote attendance count?",
+    "gold_phrases": ["supporting documentation is submitted within five business days", "approved it before class"],
+    "gold_documents": ["Attendance Policy"],
+    "top_k": 4
+  },
+  {
+    "question": "Where are AI tools prohibited even if they are usually allowed elsewhere?",
+    "gold_phrases": ["closed-book exams", "live graded coding checks"],
+    "gold_documents": ["Ai Usage Policy"],
+    "top_k": 4
+  }
+]

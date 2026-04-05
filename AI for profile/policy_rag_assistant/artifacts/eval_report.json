@@ -1,0 +1,110 @@
+{
+  "summary": {
+    "questions_evaluated": 6,
+    "baseline_avg_phrase_recall": 0.75,
+    "rag_avg_phrase_recall": 1.0,
+    "rag_citation_hit_rate": 1.0
+  },
+  "rows": [
+    {
+      "question": "What attendance percentage triggers an academic review, and how quickly does the recovery plan need signatures?",
+      "baseline_phrase_recall": 1.0,
+      "rag_phrase_recall": 1.0,
+      "rag_citation_hit": true,
+      "baseline_answer": "The review requires a recovery plan that is signed by the student, instructor, and faculty advisor within five business days. If a student falls below 70 percent attendance at any checkpoint, the program office starts an academic review.",
+      "rag_answer": "The review requires a recovery plan that is signed by the student, instructor, and faculty advisor within five business days. If a student falls below 70 percent attendance at any checkpoint, the program office starts an academic review.",
+      "rag_citations": [
+        {
+          "document": "Attendance Policy",
+          "section": "Academic Review Threshold",
+          "chunk_id": "attendance-policy-2"
+        }
+      ]
+    },
+    {
+      "question": "Can students use AI tools on take-home assignments, and what must they disclose?",
+      "baseline_phrase_recall": 1.0,
+      "rag_phrase_recall": 1.0,
+      "rag_citation_hit": true,
+      "baseline_answer": "Students may use approved AI tools as drafting assistants on take-home assignments, project planning documents, and code review prep. When AI tools materially influence the final submission, students must disclose the tool used, the workflow step it supported, and any copied or adapted outputs.",
+      "rag_answer": "Students may use approved AI tools as drafting assistants on take-home assignments, project planning documents, and code review prep. When AI tools materially influence the final submission, students must disclose the tool used, the workflow step it supported, and any copied or adapted outputs.",
+      "rag_citations": [
+        {
+          "document": "Ai Usage Policy",
+          "section": "Allowed Use",
+          "chunk_id": "ai-usage-policy-1"
+        },
+        {
+          "document": "Ai Usage Policy",
+          "section": "Required Disclosure",
+          "chunk_id": "ai-usage-policy-2"
+        }
+      ]
+    },
+    {
+      "question": "How many hours are required for internship credit, and what extra evaluation is needed?",
+      "baseline_phrase_recall": 1.0,
+      "rag_phrase_recall": 1.0,
+      "rag_citation_hit": true,
+      "baseline_answer": "Students earn internship credit after completing at least 120 supervised hours, a midpoint reflection, and a final supervisor evaluation. Teams that miss two consecutive advisor check-ins are flagged for program intervention and must present a revised delivery plan.",
+      "rag_answer": "Students earn internship credit after completing at least 120 supervised hours, a midpoint reflection, and a final supervisor evaluation. Hours completed before the internship agreement is approved cannot be counted toward credit.",
+      "rag_citations": [
+        {
+          "document": "Internship Policy",
+          "section": "Credit Requirements",
+          "chunk_id": "internship-policy-1"
+        }
+      ]
+    },
+    {
+      "question": "What happens if a capstone team misses two advisor check-ins in a row?",
+      "baseline_phrase_recall": 1.0,
+      "rag_phrase_recall": 1.0,
+      "rag_citation_hit": true,
+      "baseline_answer": "Teams that miss two consecutive advisor check-ins are flagged for program intervention and must present a revised delivery plan. Each team meets its faculty advisor at least once every two weeks.",
+      "rag_answer": "Teams that miss two consecutive advisor check-ins are flagged for program intervention and must present a revised delivery plan. Each team meets its faculty advisor at least once every two weeks.",
+      "rag_citations": [
+        {
+          "document": "Capstone Policy",
+          "section": "Advisor Check-ins",
+          "chunk_id": "capstone-policy-2"
+        }
+      ]
+    },
+    {
+      "question": "When do excused absences count, and when does remote attendance count?",
+      "baseline_phrase_recall": 0.5,
+      "rag_phrase_recall": 1.0,
+      "rag_citation_hit": true,
+      "baseline_answer": "Remote participation only counts toward attendance when the instructor approved it before class. When AI tools materially influence the final submission, students must disclose the tool used, the workflow step it supported, and any copied or adapted outputs.",
+      "rag_answer": "Remote participation only counts toward attendance when the instructor approved it before class. Documented illness, family emergencies, and approved competition travel can be excused if supporting documentation is submitted within five business days.",
+      "rag_citations": [
+        {
+          "document": "Attendance Policy",
+          "section": "Excused Absences",
+          "chunk_id": "attendance-policy-3"
+        }
+      ]
+    },
+    {
+      "question": "Where are AI tools prohibited even if they are usually allowed elsewhere?",
+      "baseline_phrase_recall": 0.0,
+      "rag_phrase_recall": 1.0,
+      "rag_citation_hit": true,
+      "baseline_answer": "Students may use approved AI tools as drafting assistants on take-home assignments, project planning documents, and code review prep. They remain responsible for verifying the accuracy, originality, and citation quality of any submitted work.",
+      "rag_answer": "Students may use generative AI tools for brainstorming, drafting, and debugging support during the capstone. Students may not use AI tools during closed-book exams, live graded coding checks, or assignments that explicitly require unaided work.",
+      "rag_citations": [
+        {
+          "document": "Capstone Policy",
+          "section": "AI Tool Disclosure",
+          "chunk_id": "capstone-policy-3"
+        },
+        {
+          "document": "Ai Usage Policy",
+          "section": "Prohibited Use",
+          "chunk_id": "ai-usage-policy-3"
+        }
+      ]
+    }
+  ]
+}

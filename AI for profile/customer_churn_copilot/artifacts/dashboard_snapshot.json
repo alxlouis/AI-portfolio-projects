@@ -1,0 +1,74 @@
+{
+  "dataset_size": 3200,
+  "churn_rate": 0.5,
+  "segment_counts": {
+    "low": 851,
+    "medium": 763,
+    "high": 736,
+    "critical": 850
+  },
+  "feature_importance": [
+    {
+      "feature": "nps_score",
+      "importance": 0.1275
+    },
+    {
+      "feature": "last_login_days",
+      "importance": 0.0786
+    },
+    {
+      "feature": "monthly_spend",
+      "importance": 0.0655
+    },
+    {
+      "feature": "tenure_months",
+      "importance": 0.0364
+    },
+    {
+      "feature": "usage_hours_weekly",
+      "importance": 0.0303
+    },
+    {
+      "feature": "support_tickets_90d",
+      "importance": 0.0164
+    },
+    {
+      "feature": "discount_rate",
+      "importance": 0.0099
+    },
+    {
+      "feature": "contract_type",
+      "importance": 0.0098
+    }
+  ],
+  "candidate_metrics": {
+    "logistic_regression": {
+      "roc_auc": 0.8453,
+      "f1": 0.7613,
+      "precision": 0.7867,
+      "recall": 0.7375,
+      "brier_score": 0.1605
+    },
+    "random_forest": {
+      "roc_auc": 0.825,
+      "f1": 0.7298,
+      "precision": 0.7372,
+      "recall": 0.7225,
+      "brier_score": 0.1802
+    },
+    "gradient_boosting": {
+      "roc_auc": 0.8297,
+      "f1": 0.7478,
+      "precision": 0.7584,
+      "recall": 0.7375,
+      "brier_score": 0.1681
+    }
+  },
+  "final_metrics": {
+    "roc_auc": 0.8452,
+    "f1": 0.7613,
+    "precision": 0.7867,
+    "recall": 0.7375,
+    "brier_score": 0.1606
+  }
+}
